@@ -19,7 +19,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 88px;
+  scroll-padding-top: 24px;
 }
 
 body {
@@ -48,66 +48,6 @@ select {
   font: inherit;
 }
 
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  width: min(100% - 28px, var(--container));
-  min-height: 72px;
-  margin: 12px auto 0;
-  padding: 12px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 999px;
-  background: rgba(255, 248, 244, 0.88);
-  box-shadow: 0 12px 35px rgba(73, 42, 31, 0.08);
-  backdrop-filter: blur(14px);
-}
-
-.logo {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
-  font-weight: 800;
-  white-space: nowrap;
-}
-
-.logo-mark {
-  display: grid;
-  width: 42px;
-  height: 42px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--ink);
-  color: #fff;
-  font-size: 14px;
-  letter-spacing: 0;
-}
-
-.nav-links {
-  display: none;
-  align-items: center;
-  gap: 22px;
-  color: var(--muted);
-  font-size: 15px;
-}
-
-.header-action {
-  display: none;
-  min-height: 42px;
-  align-items: center;
-  justify-content: center;
-  padding: 0 18px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  font-weight: 800;
-}
-
 .section {
   padding: 70px 0;
 }
@@ -118,8 +58,8 @@ select {
 }
 
 .hero {
-  min-height: calc(100svh - 84px);
-  padding-top: 38px;
+  min-height: 100svh;
+  padding-top: 56px;
   background:
     radial-gradient(circle at 88% 16%, rgba(242, 102, 94, 0.19), transparent 31%),
     linear-gradient(180deg, #fff8f4 0%, #fff1ec 100%);
@@ -200,7 +140,6 @@ h3 {
 }
 
 .button:hover,
-.header-action:hover,
 .program-card:hover {
   transform: translateY(-2px);
 }
@@ -463,14 +402,6 @@ h3 {
 }
 
 @media (min-width: 620px) {
-  .header-action {
-    display: inline-flex;
-  }
-
-  .nav-links {
-    display: flex;
-  }
-
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -510,15 +441,7 @@ h3 {
 
 @media (max-width: 430px) {
   html {
-    scroll-padding-top: 72px;
-  }
-
-  .site-header {
-    width: min(100% - 16px, var(--container));
-    gap: 8px;
-    min-height: 64px;
-    margin-top: 8px;
-    padding: 10px;
+    scroll-padding-top: 16px;
   }
 
   .container {
@@ -531,7 +454,7 @@ h3 {
 
   .hero {
     min-height: auto;
-    padding-top: 32px;
+    padding-top: 28px;
   }
 
   .hero-grid,
